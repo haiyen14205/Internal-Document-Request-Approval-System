@@ -1,4 +1,4 @@
-# 📋 DỰ ÁN: XÂY DỰNG HỆ THỐNG QUẢN LÝ QUY TRÌNH PHÊ DUYỆT VĂN BẢN VÀ ĐỀ NGHỊ NỘI BỘ
+# DỰ ÁN: XÂY DỰNG HỆ THỐNG QUẢN LÝ QUY TRÌNH PHÊ DUYỆT VĂN BẢN VÀ ĐỀ NGHỊ NỘI BỘ
 
 | Thông tin chung | Chi tiết |
 | :--- | :--- |
@@ -16,7 +16,7 @@ Dự án **Xây dựng Hệ thống quản lý quy trình phê duyệt văn bả
 
 Trong thực tế, quy trình phê duyệt thường được thực hiện thông qua giấy tờ, email hoặc các công cụ rời rạc như Word, Excel, dẫn đến khó khăn trong việc theo dõi tiến độ, kiểm soát người xử lý, lưu trữ lịch sử và hạn chế tình trạng hồ sơ bị thất lạc hoặc chậm trễ. Hệ thống được đề xuất nhằm giải quyết những bất cập trên thông qua việc xây dựng quy trình phê duyệt linh hoạt theo từng loại văn bản, đề nghị và cấp bậc quản lý.
 
-### 🔹 Các nghiệp vụ chính bao gồm:
+### Các nghiệp vụ chính bao gồm:
 * **Quản lý văn bản và đề nghị:** Quản lý danh mục loại đề nghị như nghỉ phép, mua sắm, tạm ứng, đăng ký công tác, tờ trình...
 * **Tạo và gửi đề nghị:** Hỗ trợ tạo đề nghị theo biểu mẫu, lưu nháp, đính kèm tài liệu, cập nhật và hủy đề nghị.
 * **Quản lý quy trình phê duyệt:** Thiết lập luồng phê duyệt theo từng loại đề nghị, hỗ trợ nhiều bước và phân công người xử lý theo vai trò.
@@ -24,7 +24,7 @@ Trong thực tế, quy trình phê duyệt thường được thực hiện thô
 * **Theo dõi và tra cứu:** Cập nhật trạng thái, tìm kiếm hồ sơ và lưu trữ lịch sử xử lý, ý kiến phê duyệt.
 * **Thông báo và thống kê:** Thông báo khi hồ sơ thay đổi trạng thái; cung cấp Dashboard và báo cáo tình hình xử lý theo phòng ban, loại đề nghị và thời gian.
 
-> 🎯 **Mục tiêu:** Xây dựng hệ thống hỗ trợ quản lý quy trình phê duyệt nhiều cấp một cách tập trung, minh bạch và có khả năng truy vết; đồng thời nâng cao hiệu quả xử lý công việc và hỗ trợ nhà quản lý theo dõi, đánh giá tình hình hoạt động của đơn vị.
+>  **Mục tiêu:** Xây dựng hệ thống hỗ trợ quản lý quy trình phê duyệt nhiều cấp một cách tập trung, minh bạch và có khả năng truy vết; đồng thời nâng cao hiệu quả xử lý công việc và hỗ trợ nhà quản lý theo dõi, đánh giá tình hình hoạt động của đơn vị.
 
 ---
 
