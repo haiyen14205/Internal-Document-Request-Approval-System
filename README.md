@@ -8,7 +8,7 @@
 | **Nhóm thực hiện** | Nhóm 2 – Lớp `20261IT6133002` |
 | **Vai trò đảm nhận** | Business Analyst (BA) / Project Management Support |
 
----
+
 
 ## 1. Tổng quan dự án (Project Overview)
 
@@ -26,7 +26,7 @@ Trong thực tế, quy trình phê duyệt thường được thực hiện thô
 
 >  **Mục tiêu:** Xây dựng hệ thống hỗ trợ quản lý quy trình phê duyệt nhiều cấp một cách tập trung, minh bạch và có khả năng truy vết; đồng thời nâng cao hiệu quả xử lý công việc và hỗ trợ nhà quản lý theo dõi, đánh giá tình hình hoạt động của đơn vị.
 
----
+
 
 ## 2. Công nghệ sử dụng (Technology Stack)
 
@@ -39,7 +39,7 @@ Trong thực tế, quy trình phê duyệt thường được thực hiện thô
 * **Công cụ phát triển:** Microsoft Visual Studio 2022, SQL Server Management Studio (SSMS)
 * **Quản lý mã nguồn:** Git & GitHub
 
----
+
 
 ## 3. Cấu trúc tài liệu dự án (Project Documentation)
 
