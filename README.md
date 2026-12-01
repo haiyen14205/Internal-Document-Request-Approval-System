@@ -1,5 +1,4 @@
 # DỰ ÁN: XÂY DỰNG HỆ THỐNG QUẢN LÝ QUY TRÌNH PHÊ DUYỆT VĂN BẢN VÀ ĐỀ NGHỊ NỘI BỘ
-
 | Thông tin chung | Chi tiết |
 | :--- | :--- |
 | **Học phần** | Đồ án chuyên ngành `IT6133` |
@@ -11,7 +10,6 @@
 
 
 ## 1. Tổng quan dự án (Project Overview)
-
 Dự án **Xây dựng Hệ thống quản lý quy trình phê duyệt văn bản và đề nghị nội bộ** hướng đến số hóa và quản lý tập trung quy trình tạo lập, gửi, luân chuyển và phê duyệt văn bản, đề nghị trong các cơ quan, doanh nghiệp.
 
 Trong thực tế, quy trình phê duyệt thường được thực hiện thông qua giấy tờ, email hoặc các công cụ rời rạc như Word, Excel, dẫn đến khó khăn trong việc theo dõi tiến độ, kiểm soát người xử lý, lưu trữ lịch sử và hạn chế tình trạng hồ sơ bị thất lạc hoặc chậm trễ. Hệ thống được đề xuất nhằm giải quyết những bất cập trên thông qua việc xây dựng quy trình phê duyệt linh hoạt theo từng loại văn bản, đề nghị và cấp bậc quản lý.
@@ -29,7 +27,6 @@ Trong thực tế, quy trình phê duyệt thường được thực hiện thô
 
 
 ## 2. Công nghệ sử dụng (Technology Stack)
-
 * **Mô hình kiến trúc:** MVC (Model – View – Controller)
 * **Nền tảng phát triển:** `.NET 8.0`
 * **Ngôn ngữ lập trình:** `C#`
@@ -42,9 +39,7 @@ Trong thực tế, quy trình phê duyệt thường được thực hiện thô
 
 
 ## 3. Cấu trúc tài liệu dự án (Project Documentation)
-
 Báo cáo đồ án được tổ chức thành các nội dung chính:
-
 1. **Chương 1 – Khảo sát hệ thống:** Khảo sát nghiệp vụ hiện tại, xác định các vấn đề tồn tại, phân tích yêu cầu và đề xuất giải pháp hệ thống mới.
 2. **Chương 2 – Phân tích hệ thống:** Xây dựng biểu đồ Use Case, đặc tả các chức năng và mô hình hóa tương tác giữa người dùng với hệ thống.
 3. **Chương 3 – Thiết kế & Cài đặt:** *(Đang thực hiện)*
